@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homestay Gió Núi</title>
+</head>
+<body>
+
+  <header>
+    <h1>Homestay Gió Núi</h1>
+    <p>Thông tin 3 loại phòng, giá phòng và đặt phòng trực tuyến.</p>
+    <nav>
+      <ul>
+        <li><a href="#bang-phong">Loại phòng và Giá</a></li>
+        <li><a href="#dat-phong">Đặt phòng</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Danh sách loại phòng và tình trạng phòng trống</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Loại phòng</th>
+            <th>Sức chứa tối đa</th>
+            <th>Giá mỗi đêm</th>
+            <th>Tình trạng hiện tại</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Phòng Đồi Thông</td>
+            <td>6 người</td>
+            <td>800.000 VNĐ</td>
+            <td>Còn trống</td>
+          </tr>
+          <tr>
+            <td>Phòng Suối Mây</td>
+            <td>6 người</td>
+            <td>1.000.000 VNĐ</td>
+            <td>Còn trống</td>
+          </tr>
+          <tr>
+            <td>Phòng Đỉnh Gió</td>
+            <td>6 người</td>
+            <td>1.300.000 VNĐ</td>
+            <td>Hết phòng</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Lưu ý:</strong> Mỗi phòng ở tối đa 6 người.</p>
+    </section>
+
+    <section>
+      <h2>Đăng ký đặt phòng</h2>
+      <form action="dat-phong" method="POST">
+        <p>
+          <label for="ho-ten">Họ và tên:</label>
+          <input type="text" id="ho-ten" name="ho_ten" placeholder="Họ và tên" required>
+        </p>
+
+        <p>
+          <label for="so-dien-thoai">Số điện thoại:</label>
+          <input type="tel" id="so-dien-thoai" name="so_dien_thoai" placeholder="Số điện thoại" required>
+        </p>
+
+        <p>
+          <label for="ngay-nhan">Ngày nhận phòng:</label>
+          <input type="date" id="ngay-nhan" name="ngay_nhan" placeholder="Ngày nhận phòng" required>
+        </p>
+
+        <p>
+          <label for="ngay-tra">Ngày trả phòng:</label>
+          <input type="date" id="ngay-tra" name="ngay_tra" placeholder="Ngày trả phòng" required>
+        </p>
+
+        <p>
+          <label for="so-nguoi">Số người (tối đa 6 người):</label>
+          <input type="number" id="so-nguoi" name="so_nguoi" min="1" max="6" placeholder="1" required>
+        </p>
+
+        <p> 
+          <h2>Chọn loại phòng</h2>
+          <p>
+            <input type="radio" id="phong-doi-thong" name="loai_phong" value="doi_thong" required>
+            <label for="phong-doi-thong">Phòng Đồi Thông - 800.000 VNĐ/đêm</label>
+          </p>  
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC11UgPMCXcgQ7RGEkV00YQGNlf5C-ODnx-jeclbHbotAcuuapl2R1i6R_&amp;s=10" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" style="max-width: 200px; --xGflle: 1.502212389380531;" alt="Pine Hill homestay Tam Đảo: săn mây, bể bơi vô cực view núi giá từ 300k" jsname="kn3ccd">   
+          <p>
+            <input type="radio" id="phong-suoi-may" name="loai_phong" value="suoi_may">
+            <label for="phong-suoi-may">Phòng Suối Mây - 1.000.000 VNĐ/đêm</label>
+          </p>
+          <p>
+            <img class="HsbbGb" alt="Khu nghỉ dưỡng và Spa Suối Mây Garden, Cửa Lấp, Đảo Phú Quốc" id="dimg_3EQja9CEDomLseMPi96O6A4_271" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7yO6XRlXmWpd_6SeBp4f4PYt_osQtvNmwRdulrgcSqA&amp;s=10" ; style="max-width: 200px ; data-csiid="3EQja9CEDomLseMPi96O6A4_84" data-atf="4 ">
+          </p>
+          <p>
+            <input type="radio" id="phong-dinh-gio" name="loai_phong" value="dinh_gio">
+            <label for="phong-dinh-gio">Phòng Đỉnh Gió - 1.300.000 VNĐ/đêm (Hết phòng)</label>
+          </p>
+          <p>
+            <img class="HsbbGb" alt="Đỉnh Gió Tà Xùa: cách trung tâm 3,1 km, giờ đẹp, miễn phí vé" id="dimg_OUUja9n4E6-WwcsP3aaakAY_213" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYw3xcZsXpcmbjz8WqfUkot27GqI4MUDBckoXH02S47g&amp;s=10" ; style="max-width: 200px ;   data-csiid="OUUja9n4E6-WwcsP3aaakAY_58" data-atf="4">
+        </p>
+
+        <p>
+          <label for="dieu-dan-them">Điều khách dặn thêm (ăn chay, giường phụ...):</label>
+          <textarea id="dieu-dan-them" name="dieu_dan_them" maxlength="200  "></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Đặt phòng</button>
+          <button type="reset">Nhập lại</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Homestay Gió Núi</p>
+    <p>Hotline: 0123 456 789</p>
+  </footer>
+
+</body>
+</html>
